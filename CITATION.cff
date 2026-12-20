@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "bert-sentiment: what are students telling us? From counting words to BERT, in Spanish and English"
+authors:
+  - family-names: Arias
+    given-names: Miguel
+type: software
+license: MIT
+repository-code: "https://github.com/miguel-arias-sv/bert-sentiment"
+url: "https://miguel-arias-sv.github.io/bert-sentiment/"
+version: 0.1.0
+date-released: 2026-12-19
+keywords:
+  - sentiment analysis
+  - BERT
+  - BERTopic
+  - student feedback
+  - Spanish
+  - teaching

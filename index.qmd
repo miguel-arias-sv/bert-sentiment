@@ -1,0 +1,36 @@
+---
+title: "What are students telling us?"
+toc: false
+---
+
+```{=html}
+<div class="hero-art"><img src="assets/art/hero.svg" alt="Miguel's cartoon with speech bubbles in Spanish and English around them" width="1200" height="460"></div>
+<div class="hero">
+  <h2>From counting words to BERT, in Spanish and English</h2>
+  <p>Universities collect thousands of comments that nobody has time to read. Can a computer help? Seven short lessons try three
+  models on the same comments, from a list of words to BERT, and then explore topics with BERTopic.</p>
+  <p>The comments are real: <strong>open data</strong> from Peru and Canada. The sentences you will read here are invented, to
+  protect the students.</p>
+  <a class="btn btn-primary" href="lessons/1-what-a-label-means.html">Start with Lesson 1</a>
+  <a class="btn btn-outline-primary" href="https://colab.research.google.com/github/miguel-arias-sv/bert-sentiment/blob/main/notebooks/bert-sentiment.ipynb">Open the notebook in Colab</a>
+  <a class="btn btn-outline-secondary" href="data.html">About the data</a>
+</div>
+<div class="card-grid">
+  <a class="lesson-card" href="lessons/1-what-a-label-means.html"><img src="assets/art/lesson-1.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 1</div><div class="ttl">What a label means</div><div class="dsc">Guess the label. You will not get them all, and there is a reason.</div></div></a>
+  <a class="lesson-card" href="lessons/2-counting-words.html"><img src="assets/art/lesson-2.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 2</div><div class="ttl">Counting words</div><div class="dsc">Write a comment and see each word pull to one side.</div></div></a>
+  <a class="lesson-card" href="lessons/3-a-map-of-meaning.html"><img src="assets/art/lesson-3.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 3</div><div class="ttl">A map of meaning</div><div class="dsc">Sentences become points, and translations become neighbours.</div></div></a>
+  <a class="lesson-card" href="lessons/4-bert.html"><img src="assets/art/lesson-4.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 4</div><div class="ttl">BERT</div><div class="dsc">A model that reads the whole sentence. Is it worth the wait?</div></div></a>
+  <a class="lesson-card" href="lessons/5-crossing-languages.html"><img src="assets/art/lesson-5.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 5</div><div class="ttl">Crossing languages</div><div class="dsc">Learn in Spanish, get tested in English. What survives?</div></div></a>
+  <a class="lesson-card" href="lessons/6-a-real-survey.html"><img src="assets/art/lesson-6.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 6</div><div class="ttl">A real survey</div><div class="dsc">Two models read the answers of a Canadian university.</div></div></a>
+  <a class="lesson-card" href="lessons/7-topics.html"><img src="assets/art/lesson-7.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 7</div><div class="ttl">Topics with BERTopic</div><div class="dsc">Exploratory: find groups that nobody labelled, and doubt them.</div></div></a>
+</div>
+```
+
+## What you will find
+
+- **One question, three models.** The same comments and the same test, so what changes is only the way of reading.
+- **Light pages.** The big models ran beforehand. In Lesson 2 a small one runs in your browser, and what you write stays there.
+- **Credit to the authors.** Every dataset, method and idea links to the people behind it, in the [references](references.md).
+- **Doubts included.** Each lesson says where the model fails, and the last one is marked as exploratory.
+
+Made by [Miguel Arias](https://github.com/miguel-arias-sv). The cartoon is me.

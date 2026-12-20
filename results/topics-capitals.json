@@ -1,0 +1,32 @@
+{
+ "n": 12000,
+ "in_capitals": 446,
+ "as written, 10": {
+  "topic": 6,
+  "size": 418,
+  "capitals": 0.9665,
+  "next": 0.0152,
+  "caught": 0.9058
+ },
+ "as written, 20": {
+  "topic": 7,
+  "size": 418,
+  "capitals": 0.9665,
+  "next": 0.0152,
+  "caught": 0.9058
+ },
+ "lower case, 10": {
+  "topic": 4,
+  "size": 545,
+  "capitals": 0.0495,
+  "next": 0.044,
+  "caught": 0.0605
+ },
+ "lower case, 20": {
+  "topic": 18,
+  "size": 61,
+  "capitals": 0.0656,
+  "next": 0.0618,
+  "caught": 0.009
+ }
+}

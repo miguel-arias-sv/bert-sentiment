@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd, data.md, references.md, "lessons/*.md"]
+  resources:
+    - assets/data/lab.json
+    - assets/art/*.svg
+    - figures/social-card.png
+
+website:
+  title: "bert-sentiment"
+  site-url: https://miguel-arias-sv.github.io/bert-sentiment/
+  repo-url: https://github.com/miguel-arias-sv/bert-sentiment
+  description: "What are students telling us? From counting words to BERT, in Spanish and English, with live graphs."
+  image: figures/social-card.png
+  image-alt: "What are students telling us? From counting words to BERT, with Miguel's cartoon"
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+  favicon: assets/art/maple-leaf.svg
+  repo-actions: [source, issue]
+  search: true
+  page-navigation: true
+  bread-crumbs: false
+  sidebar:
+    style: floating
+    logo: assets/art/miguel-head.svg
+    logo-alt: "Miguel's cartoon"
+    contents:
+      - text: "Start here"
+        href: index.qmd
+      - section: "From words to meaning"
+        contents:
+          - { text: "1 · What a label means", href: lessons/1-what-a-label-means.md }
+          - { text: "2 · Counting words", href: lessons/2-counting-words.md }
+          - { text: "3 · A map of meaning", href: lessons/3-a-map-of-meaning.md }
+          - { text: "4 · BERT", href: lessons/4-bert.md }
+      - section: "Does it travel?"
+        contents:
+          - { text: "5 · Crossing languages", href: lessons/5-crossing-languages.md }
+          - { text: "6 · A real survey", href: lessons/6-a-real-survey.md }
+      - section: "Exploring"
+        contents:
+          - { text: "7 · Topics with BERTopic", href: lessons/7-topics.md }
+      - section: "Behind the lab"
+        contents:
+          - { text: "The data", href: data.md }
+          - { text: "References", href: references.md }
+  page-footer:
+    left: "Text CC BY 4.0 · code MIT · built with Quarto"
+    right: "Open data from Peru and Canada"
+
+lang: en
+image: https://miguel-arias-sv.github.io/bert-sentiment/figures/social-card.png
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/theme.scss, styles/rules.scss]
+      dark: [darkly, styles/theme-dark.scss, styles/rules.scss]
+    respect-user-color-scheme: true
+    css: styles/lab.css
+    grid: { sidebar-width: 240px, body-width: 900px, margin-width: 220px }
+    toc: true
+    toc-depth: 2
+    html-math-method: katex
+    code-copy: true
+    link-external-newwindow: true
